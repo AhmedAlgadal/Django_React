@@ -62,11 +62,11 @@ npm -v
 # Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/digital-taibah.git
-cd digital-taibah
+git clone https://github.com/AhmedAlgadal/Django_React.git
+cd madinah-project
 ```
 
-Replace `<your-username>` with your GitHub username.
+
 
 ---
 
