@@ -1,7 +1,8 @@
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <h2>Digital Taibah</h2>
+      <a href="#"><h2>Digital Taibah</h2></a>
+      
     </nav>
   );
 }
