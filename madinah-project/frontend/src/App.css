@@ -51,7 +51,40 @@ body {
   border-radius: 4px;
 }
 
-.content {
+.base-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.base-body {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - 60px - 160px);
+}
+
+.base-main {
   flex: 1;
   padding: 30px;
+  background: #f8f9fa;
+  overflow-y: auto;
+}
+
+.content {
+  width: 100%;
+}
+
+.cover-image {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+  margin-bottom: 30px;
+}
+
+.cover-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  max-height: 400px;
 }

@@ -1,18 +1,11 @@
-import Navbar from "./components/Navbar";
-import Sidebar from "./components/Sidebar";
+import Base from "./components/Base";
 import Home from "./pages/Home";
-import "./App.css";
 
 function App() {
   return (
-    <>
-      <Navbar />
-
-      <div className="layout">
-        <Sidebar />
-        <Home />
-      </div>
-    </>
+    <Base>
+      <Home />
+    </Base>
   );
 }
 
